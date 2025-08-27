@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Starry Background Boxes</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: url('https://imgs.search.brave.com/y0ttJfR8y-gr5LyuGHE4lfDAgsLSKf267xTkAEnLOg4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS50ZW5vci5jb20v/M0dBdmpPWWo2NWNB/QUFBTS9zdGFycy1i/bGFjay5naWY.gif') center center fixed; /* animated GIF background */
+      background-size: cover;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .box {
+      width: 200px;
+      height: 150px;
+      background: rgba(0, 0, 0, 0.6); /* keeps text visible over stars */
+      border: 2px solid white;
+      border-radius: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px black;
+      backdrop-filter: blur(4px);
+      transition: transform 0.3s ease;
+    }
+
+    .box:hover {
+      transform: scale(1.05);
+      background: rgba(0, 0, 0, 0.8);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="box">@2n9Hanako</div>
+    <div class="box">@2n9Icey</div>
+    <div class="box">@2n9Melo</div>
+    <div class="box">@2n9Tecca</div>
+    <div class="box">@2n9FbiJr</div>
+    <div class="box">@2n9Slutting</div>
+  </div>
+</body>
+</html>
